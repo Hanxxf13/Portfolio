@@ -124,7 +124,7 @@ body:has(dialog.resume[open]){overflow:hidden}
 .split>*{min-width:0}
 .to-top{position:fixed;right:1.2rem;bottom:1.2rem;z-index:9;width:44px;height:44px;border:1px solid var(--steel);border-radius:50%;background:var(--jet);color:var(--bright)}
 .card{position:relative;overflow:hidden}
-.card::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(180px circle at var(--gx,50%) var(--gy,50%),#c084fc,transparent 70%);mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);mask-composite:exclude}
+.card::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(180px circle at var(--gx,50%) var(--gy,50%),#e9eaec,transparent 70%);mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);mask-composite:exclude}
 .card:hover::before{opacity:1}
 .timeline .card{overflow:visible}
 .timeline .card::before{inset:auto;top:1.6rem;left:calc(-1.5rem - 7px);padding:0;opacity:1;mask:none;background:var(--bright)}

@@ -11,8 +11,8 @@ void main() {
   float a = 0.55 + 0.14 * sin(uv.x * 4.0 + time * 0.5 + shift * 3.0) + 0.06 * sin(uv.x * 9.0 - time * 0.7);
   float b = 0.40 + 0.18 * sin(uv.x * 3.0 - time * 0.35 - shift * 2.0) + (mouse.y - 0.5) * 0.15;
   float silver = exp(-pow((uv.y - a) * 7.0, 2.0));
-  float violet = exp(-pow((uv.y - b) * 6.0, 2.0));
-  vec3 color = vec3(0.020) + silver * vec3(0.16, 0.17, 0.20) + violet * vec3(0.15, 0.04, 0.22);
+  float pearl = exp(-pow((uv.y - b) * 6.0, 2.0));
+  vec3 color = vec3(0.020) + silver * vec3(0.16, 0.17, 0.20) + pearl * vec3(0.13, 0.13, 0.135);
   gl_FragColor = vec4(color, 1.0);
 }`;
 
