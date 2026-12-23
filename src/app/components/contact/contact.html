@@ -5,6 +5,16 @@
     <div>
       <p>Have an internship, project or question? Write to me.</p>
       <p><a [href]="'mailto:' + profile.email">{{ profile.email }}</a></p>
+      @if (phone) {
+        <p><a [href]="'tel:' + phone">{{ phone }}</a></p>
+      }
+      @if (whatsappUrl) {
+        <p>
+          <a [href]="whatsappUrl" target="_blank" rel="noopener noreferrer">
+            WhatsApp: {{ whatsappDisplay }}
+          </a>
+        </p>
+      }
       <p><a [href]="profile.github" target="_blank" rel="noreferrer">github.com/Hanxxf13</a></p>
       <p>Bengaluru, India</p>
     </div>
