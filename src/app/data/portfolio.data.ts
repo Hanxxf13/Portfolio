@@ -4,11 +4,13 @@ export const PROFILE = {
   name: `Mohammed Haneef M A`,
   firstName: `Haneef`,
   roles: [`AI/ML Engineer in training`, `Python Developer`, `BTech CSE (AI/ML) Student`],
-  intro: `Final-year AI/ML engineering student in Bengaluru. I build practical projects in machine learning and web development, and I am working on protecting private data with PII redaction.`,
+  intro: `Final-year B.Tech Computer Science (AI/ML) student at Alliance University, Bengaluru. I work with Python, SQL and Scikit-learn, and I have frontend training in Angular and React. My projects span machine learning, quantum computing and web development, and I am currently working on PII redaction to protect private data.`,
   about: [
-    `I am a 7th semester BTech CSE (AI/ML) student at Alliance University, Bengaluru, graduating in 2027.`,
-    `I work with Python and Scikit-learn, and I have frontend training in Angular, React and Bootstrap. I like turning what I study into working projects, from house price prediction to e-commerce web pages.`,
-    `Right now I am designing a PII redaction solution that removes personal information so that private data stays safe.`,
+    `I am a final-year B.Tech Computer Science and Engineering (AI/ML) student at Alliance University, Bengaluru, graduating in 2027 with a current CGPA of 7.67.`,
+    `On the data side, I work with Python, SQL, NumPy, Pandas and Scikit-learn. My lab work covers LSTM, transfer learning and object detection with TensorFlow and YOLOv8, along with a CNN stock price case study. I have also predicted Bengaluru house prices with regression.`,
+    `I enjoy building complete applications too. I built an AI recruitment platform with candidate and HR portals, and a gadget store in React with search, compare, wishlist, cart and checkout pages. I have frontend training in Angular, React and Bootstrap.`,
+    `I like exploring new areas. I generated random bits from simulated quantum circuits with Qiskit, and developed Amphitrite, a prototype that forecasts marine plastic drift and classifies debris using simulated data.`,
+    `Right now I am designing a PII redaction solution that removes personally identifiable information so that private data stays safe.`,
   ],
   stats: [
     { value: `7.67`, label: `CGPA` },
