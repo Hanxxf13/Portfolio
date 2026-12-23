@@ -8,5 +8,6 @@
     @for (link of links; track link) {
       <button type="button" (click)="go(link)">{{ link }}</button>
     }
+    <button type="button" class="resume-link" (click)="open.set(false); resume.emit()">Resume</button>
   </nav>
 </header>

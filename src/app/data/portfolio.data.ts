@@ -4,10 +4,11 @@ export const PROFILE = {
   name: `Mohammed Haneef M A`,
   firstName: `Haneef`,
   roles: [`AI/ML Engineer in training`, `Python Developer`, `BTech CSE (AI/ML) Student`],
-  intro: `Final-year AI/ML engineering student in Bengaluru, building my skills in machine learning one project at a time.`,
+  intro: `Final-year AI/ML engineering student in Bengaluru. I build practical projects in machine learning and web development, and I am working on protecting private data with PII redaction.`,
   about: [
     `I am a 7th semester BTech CSE (AI/ML) student at Alliance University, Bengaluru, graduating in 2027.`,
-    `I work with Python and Scikit-learn, and I am currently working on a PII redaction project.`,
+    `I work with Python and Scikit-learn, and I have frontend training in Angular, React and Bootstrap. I like turning what I study into working projects, from house price prediction to e-commerce web pages.`,
+    `Right now I am designing a PII redaction solution that removes personal information so that private data stays safe.`,
   ],
   stats: [
     { value: `7.67`, label: `CGPA` },
@@ -19,7 +20,7 @@ export const PROFILE = {
   whatsapp: `919353732851`, // Digits only for wa.me
   github: `https://github.com/Hanxxf13`,
   linkedin: ``,
-  resume: ``,
+  resume: `Mohammed_Haneef_Resume.pdf`,
 };
 
 export const SKILLS = [
@@ -32,27 +33,67 @@ export const SKILLS = [
 
 export const PROJECTS = [
   {
+    title: `AI Recruitment Platform`,
+    type: `Web App`,
+    status: `Project`,
+    text: `Candidate and HR portals with Google sign-in and keyword-based resume fit scoring.`,
+    tags: [`Python`, `FastAPI`, `Streamlit`, `SQLAlchemy`],
+    link: ``,
+  },
+  {
+    title: `Quantum Random Number Generator`,
+    type: `Quantum Computing`,
+    status: `Project`,
+    text: `Random bits generated from simulated quantum circuits and checked with statistical tests.`,
+    tags: [`Python`, `Qiskit`, `SciPy`],
+    link: ``,
+  },
+  {
+    title: `Amphitrite`,
+    type: `Marine Plastic Monitoring`,
+    status: `Prototype`,
+    text: `A web prototype that forecasts plastic drift and classifies debris using simulated data.`,
+    tags: [`Python`, `Flask`],
+    link: ``,
+  },
+  {
+    title: `Deep Learning Lab Work`,
+    type: `Deep Learning`,
+    status: `Lab work`,
+    text: `LSTM, transfer learning and object detection exercises, plus a CNN stock price case study.`,
+    tags: [`TensorFlow`, `YOLOv8`],
+    link: ``,
+  },
+  {
     title: `PII Redaction`,
     type: `Privacy / Data`,
     status: `In progress`,
-    text: `A design project that removes personally identifiable information to keep private data safe.`,
-    tags: [] as string[],
+    text: `Designing a solution that removes personally identifiable information to keep private data safe.`,
+    tags: [],
     link: ``,
   },
   {
     title: `Bengaluru House Price Prediction`,
     type: `Regression`,
     status: `Mini project`,
-    text: `Predicting house prices from Bengaluru housing data from Kaggle, built for the AutoML subject.`,
+    text: `Predicted house prices with regression using Bengaluru housing data from Kaggle.`,
     tags: [`Regression`, `Kaggle data`, `AutoML`],
     link: ``,
   },
   {
     title: `Gadget Store`,
-    type: `Web Design`,
-    status: `Design assignment`,
-    text: `A responsive e-commerce site for gadgets with product, cart and checkout pages, designed from a Figma file.`,
-    tags: [`HTML`, `CSS`, `Figma`],
+    type: `E-commerce`,
+    status: `Project`,
+    text: `A responsive e-commerce site with search, compare, wishlist, cart and checkout pages.`,
+    tags: [`React`, `React Router`, `CSS`, `Figma`],
+    link: ``,
+  },
+  {
+    title: `Personal Portfolio Website`,
+    type: `Web`,
+    status: `In progress`,
+    text: `A component-based portfolio with sections for skills, projects, education and certifications.`,
+    tags: [`Angular`, `TypeScript`, `CSS`],
     link: ``,
   },
 ];

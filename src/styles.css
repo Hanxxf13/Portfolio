@@ -105,3 +105,26 @@ footer{text-align:center;color:var(--steel);padding-top:3rem}
 /* Angular wrapper elements */
 app-root,app-hero,app-portal,app-about,app-skills,app-projects,app-education,app-certifications,app-contact{display:block}
 app-intro,app-navbar,app-portrait,app-typewriter,app-carousel{display:contents}
+
+/* Aurora, intro dots, resume, contact links, card glow */
+app-aurora,app-resume{display:contents}
+.aurora{position:fixed;inset:0;width:100%;height:100%;filter:none;opacity:1;background:none;animation:none}
+.dots{width:min(220px,55vw);height:auto}
+.nav nav .resume-link{color:var(--bright)}
+dialog.resume{margin:auto;width:min(820px,94vw);max-height:90vh;padding:0 1rem 1rem;background:var(--jet);color:inherit;border:1px solid var(--line);border-radius:16px;overflow:auto}
+dialog.resume::backdrop{background:#000c}
+dialog.resume header{position:sticky;top:0;display:flex;justify-content:flex-end;gap:.6rem;padding:1rem 0;background:var(--jet)}
+dialog.resume img{display:block;width:100%;margin-bottom:1rem;background:#fff}
+body:has(dialog.resume[open]){overflow:hidden}
+.links{display:grid;gap:.7rem}
+.links .card{flex-direction:row;align-items:center;gap:1rem;padding:.8rem 1rem;text-decoration:none}
+.links svg{flex:none;width:26px;height:26px;fill:none;stroke:var(--bright);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.links span{display:block;min-width:0;color:var(--bright);overflow-wrap:anywhere}
+.links small{display:block;color:var(--steel);font-size:.75rem}
+.split>*{min-width:0}
+.to-top{position:fixed;right:1.2rem;bottom:1.2rem;z-index:9;width:44px;height:44px;border:1px solid var(--steel);border-radius:50%;background:var(--jet);color:var(--bright)}
+.card{position:relative;overflow:hidden}
+.card::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(180px circle at var(--gx,50%) var(--gy,50%),#c084fc,transparent 70%);mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);mask-composite:exclude}
+.card:hover::before{opacity:1}
+.timeline .card{overflow:visible}
+.timeline .card::before{inset:auto;top:1.6rem;left:calc(-1.5rem - 7px);padding:0;opacity:1;mask:none;background:var(--bright)}

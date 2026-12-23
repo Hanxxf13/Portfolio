@@ -1,4 +1,4 @@
-import { Component, ElementRef, signal, viewChild } from '@angular/core';
+import { Component, ElementRef, signal, viewChild, output } from '@angular/core';
 import { PROFILE } from '../../data/portfolio.data';
 import { scrollToSection } from '../../shared/motion';
 
@@ -8,6 +8,7 @@ import { scrollToSection } from '../../shared/motion';
   host: { '(window:scroll)': 'onScroll()' },
 })
 export class Navbar {
+  readonly resume = output<void>();
   readonly logo = PROFILE.firstName.toUpperCase();
   readonly links = ['about', 'skills', 'projects', 'education', 'certifications', 'contact'];
   readonly open = signal(false);

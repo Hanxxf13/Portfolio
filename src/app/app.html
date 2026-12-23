@@ -1,10 +1,10 @@
 @if (!entered()) {
   <app-intro (enter)="entered.set(true)" />
 } @else {
-  <div class="aurora" aria-hidden="true"></div>
-  <app-navbar />
+  <app-aurora />
+  <app-navbar (resume)="resumeOpen.set(true)" />
   <main>
-    <app-hero />
+    <app-hero (resume)="resumeOpen.set(true)" />
     <app-portal id="about" word="ABOUT" [focus]="2"><app-about /></app-portal>
     <app-portal id="skills" word="SKILLS" [focus]="2"><app-skills /></app-portal>
     <app-portal id="projects" word="PROJECTS" [focus]="3"><app-projects /></app-portal>
@@ -12,4 +12,10 @@
     <app-portal id="certifications" word="CERTIFICATES" [focus]="5"><app-certifications /></app-portal>
     <app-portal id="contact" word="CONTACT" [focus]="3"><app-contact /></app-portal>
   </main>
+  @if (showTop()) {
+    <button type="button" class="to-top" aria-label="Back to top" (click)="toTop()">↑</button>
+  }
+  @if (resumeOpen()) {
+    <app-resume (closed)="resumeOpen.set(false)" />
+  }
 }

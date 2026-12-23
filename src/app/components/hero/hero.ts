@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, output } from '@angular/core';
 import { PROFILE } from '../../data/portfolio.data';
 import { Portrait } from '../portrait/portrait';
 import { Typewriter } from '../typewriter/typewriter';
@@ -10,6 +10,7 @@ import { Carousel } from '../carousel/carousel';
   templateUrl: './hero.html',
 })
 export class Hero {
+  readonly resume = output<void>();
   readonly profile = PROFILE;
   readonly lines = ['MOHAMMED', 'HANEEF'];
 

@@ -4,19 +4,48 @@
   <div class="split">
     <div>
       <p>Have an internship, project or question? Write to me.</p>
-      <p><a [href]="'mailto:' + profile.email">{{ profile.email }}</a></p>
-      @if (phone) {
-        <p><a [href]="'tel:' + phone">{{ phone }}</a></p>
-      }
-      @if (whatsappUrl) {
-        <p>
-          <a [href]="whatsappUrl" target="_blank" rel="noopener noreferrer">
-            WhatsApp: {{ whatsappDisplay }}
+      <ul class="links">
+        <li>
+          <a class="card" [href]="'mailto:' + profile.email">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            <span><small>Email</small>{{ profile.email }}</span>
           </a>
-        </p>
-      }
-      <p><a [href]="profile.github" target="_blank" rel="noreferrer">github.com/Hanxxf13</a></p>
-      <p>Bengaluru, India</p>
+        </li>
+        @if (phone) {
+        <li>
+          <a class="card" [href]="'tel:' + phone">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            <span><small>Phone</small>{{ phone }}</span>
+          </a>
+        </li>
+        }
+        @if (whatsappUrl) {
+        <li>
+          <a class="card" [href]="whatsappUrl" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l1.6-4.8A8.5 8.5 0 1 1 8 19.5z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.500-2.200-1-1 1c-1.200-.500-2.300-1.600-2.800-2.800l1-1-1-2.200z"/></svg>
+            <span><small>WhatsApp</small>{{ whatsappDisplay }}</span>
+          </a>
+        </li>
+        }
+        <li>
+          <a class="card" [href]="profile.github" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.300 1.400-4.300-2.200-6-2.700m12 5.200v-3.400c0-1 .100-1.400-.500-2 2.800-.300 5.500-1.400 5.500-6a4.600 4.600 0 0 0-1.300-3.200 4.200 4.200 0 0 0-.100-3.200s-1-.300-3.500 1.300a12 12 0 0 0-6.200 0C6.400 3.400 5.400 3.700 5.400 3.700a4.200 4.200 0 0 0-.100 3.200A4.600 4.600 0 0 0 4 10.100c0 4.600 2.700 5.700 5.500 6-.600.600-.600 1.200-.500 2V21.500"/></svg>
+            <span><small>GitHub</small>github.com/Hanxxf13</span>
+          </a>
+        </li>
+        <li>
+          <a class="card" [href]="profile.resume" download>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h8l5 5v15H6z"/><path d="M14 2v5h5M9 13h7M9 17h7"/></svg>
+            <span><small>Resume</small>Download PDF</span>
+          </a>
+        </li>
+        <li>
+          <div class="card">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.200 7-12a7 7 0 0 0-14 0c0 5.800 7 12 7 12z"/><circle cx="12" cy="10" r="2.500"/></svg>
+            <span><small>Location</small>Bengaluru, India</span>
+          </div>
+        </li>
+      </ul>
     </div>
     <form class="card" (submit)="send($event)">
       <label>Your name<input name="name" required /></label>
