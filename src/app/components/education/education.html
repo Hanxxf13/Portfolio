@@ -1,0 +1,14 @@
+<section appReveal>
+  <p class="mono kicker">04 / FOUNDATION</p>
+  <h2 class="silver">Education</h2>
+  <ol class="timeline">
+    @for (item of education; track item.year) {
+      <li class="card">
+        <span class="mono">{{ item.year }}</span>
+        <h3>{{ item.title }}</h3>
+        <p>{{ item.place }}</p>
+        <ul class="tags"><li>{{ item.score }}</li></ul>
+      </li>
+    }
+  </ol>
+</section>

@@ -1,0 +1,23 @@
+<section id="home" class="hero" (pointermove)="spotlight($event)">
+  <p class="mono kicker">BTECH CSE (AI/ML) · BENGALURU · CLASS OF 2027</p>
+
+  <div class="masthead">
+    <div class="name">
+      <h1>@for (line of lines; track line) {<span>{{ line }}</span>}</h1>
+      <div class="lit" aria-hidden="true">@for (line of lines; track line) {<span>{{ line }}</span>}</div>
+    </div>
+    <app-portrait />
+  </div>
+
+  <div class="columns">
+    <div>
+      <p>{{ profile.intro }}</p>
+      <div class="actions">
+        <a class="btn solid" [href]="'mailto:' + profile.email">Email me</a>
+        <a class="btn" [href]="profile.github" target="_blank" rel="noreferrer">GitHub</a>
+      </div>
+    </div>
+    <app-typewriter />
+    <app-carousel />
+  </div>
+</section>

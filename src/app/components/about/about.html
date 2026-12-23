@@ -1,0 +1,12 @@
+<section appReveal>
+  <p class="mono kicker">01 / PROFILE</p>
+  <h2 class="silver">About me</h2>
+  @for (para of profile.about; track para) {
+    <p>{{ para }}</p>
+  }
+  <div class="grid">
+    @for (stat of profile.stats; track stat.label) {
+      <div class="card stat"><strong class="silver">{{ stat.value }}</strong><span>{{ stat.label }}</span></div>
+    }
+  </div>
+</section>

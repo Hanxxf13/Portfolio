@@ -1,0 +1,11 @@
+<div class="stage">
+  <div class="carousel" [style.transform]="'translateZ(-150px) rotateY(' + -turn() * step + 'deg)'">
+    @for (project of projects; track project.title; let i = $index) {
+      <button type="button" class="book" [style.transform]="'rotateY(' + i * step + 'deg) translateZ(150px)'" (click)="openProjects()">
+        <span class="mono">VOL. {{ i + 1 }}</span>
+        <strong>{{ project.title }}</strong>
+        <span class="mono">{{ project.type }}</span>
+      </button>
+    }
+  </div>
+</div>

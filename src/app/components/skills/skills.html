@@ -1,0 +1,18 @@
+<section appReveal>
+  <p class="mono kicker">02 / TOOLKIT</p>
+  <h2 class="silver">Skills</h2>
+  <div class="tabs">
+    @for (name of tabs; track name) {
+      <button type="button" [class.on]="name === tab()" (click)="tab.set(name)">{{ name }}</button>
+    }
+    <input aria-label="Search skills" placeholder="Search a skill" [value]="query()" (input)="search($event)" />
+  </div>
+  <div class="grid small">
+    @for (skill of list(); track skill.name) {
+      <div class="card"><strong>{{ skill.name }}</strong><span>{{ skill.group }}</span></div>
+    }
+  </div>
+  @if (!list().length) {
+    <p>No matching skill.</p>
+  }
+</section>

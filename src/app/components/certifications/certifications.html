@@ -1,0 +1,9 @@
+<section appReveal>
+  <p class="mono kicker">05 / CREDENTIALS</p>
+  <h2 class="silver">Certifications</h2>
+  <div class="grid">
+    @for (cert of certificates; track cert.name) {
+      <div class="card"><strong>{{ cert.name }}</strong><span>{{ cert.by }}</span></div>
+    }
+  </div>
+</section>

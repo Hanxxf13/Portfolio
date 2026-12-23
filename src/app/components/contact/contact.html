@@ -1,0 +1,18 @@
+<section appReveal>
+  <p class="mono kicker">06 / REACH OUT</p>
+  <h2 class="silver">Contact</h2>
+  <div class="split">
+    <div>
+      <p>Have an internship, project or question? Write to me.</p>
+      <p><a [href]="'mailto:' + profile.email">{{ profile.email }}</a></p>
+      <p><a [href]="profile.github" target="_blank" rel="noreferrer">github.com/Hanxxf13</a></p>
+      <p>Bengaluru, India</p>
+    </div>
+    <form class="card" (submit)="send($event)">
+      <label>Your name<input name="name" required /></label>
+      <label>Message<textarea name="message" rows="5" required></textarea></label>
+      <button type="submit" class="btn solid">Open in email app</button>
+    </form>
+  </div>
+  <footer class="mono">© {{ year }} Mohammed Haneef M A</footer>
+</section>
