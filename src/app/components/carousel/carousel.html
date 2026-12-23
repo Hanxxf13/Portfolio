@@ -1,11 +1,17 @@
-<div class="stage">
-  <div class="carousel" [style.transform]="'translateZ(-150px) rotateY(' + -turn() * step + 'deg)'">
+<div class="stage" (mouseenter)="paused = true" (mouseleave)="paused = false">
+  <div class="deck">
     @for (project of projects; track project.title; let i = $index) {
-      <button type="button" class="book" [style.transform]="'rotateY(' + i * step + 'deg) translateZ(150px)'" (click)="openProjects()">
+      <button type="button" class="book" [class.front]="offset(i) === 0" [class.away]="offset(i) < -1 || offset(i) > 1"
+        [style.--o]="offset(i)" (click)="pick(i)">
         <span class="mono">VOL. {{ i + 1 }}</span>
         <strong>{{ project.title }}</strong>
         <span class="mono">{{ project.type }}</span>
       </button>
     }
+  </div>
+  <div class="arrows">
+    <button type="button" class="btn" aria-label="Previous project" (click)="move(-1)">←</button>
+    <span class="mono">{{ active() + 1 }} / {{ projects.length }}</span>
+    <button type="button" class="btn" aria-label="Next project" (click)="move(1)">→</button>
   </div>
 </div>

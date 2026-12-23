@@ -50,11 +50,6 @@ button{cursor:pointer;background:0 0;border:0}
 .note i{background:var(--silver);vertical-align:middle;width:7px;height:1em;margin-left:3px;animation:1s step-end infinite blink;display:inline-block}
 @keyframes blink{50%{opacity:0}
 }
-.stage{perspective:1000px;place-items:center;height:270px;display:grid}
-.carousel{width:170px;height:230px;transform-style:preserve-3d;transition:transform 1s cubic-bezier(.6,0,.2,1);position:relative}
-.book{text-align:left;backface-visibility:hidden;background:linear-gradient(90deg,#7b7e85 0 7px,#111 7px 9px,#0000 9px),linear-gradient(145deg,#222326,#08080a 60%,#2b2c30);border:1px solid #55575d;border-radius:4px 10px 10px 4px;flex-direction:column;justify-content:space-between;padding:1rem 1rem 1rem 1.4rem;display:flex;position:absolute;inset:0}
-.book strong{color:var(--bright);font-size:1.15rem;line-height:1.3}
-.book span{color:var(--steel);font-size:.65rem}
 .approach{height:190vh}
 .pin{height:100vh;position:sticky;top:0;overflow:hidden}
 .word{width:100%;height:100%;font-weight:700;display:block}
@@ -128,3 +123,13 @@ body:has(dialog.resume[open]){overflow:hidden}
 .card:hover::before{opacity:1}
 .timeline .card{overflow:visible}
 .timeline .card::before{inset:auto;top:1.6rem;left:calc(-1.5rem - 7px);padding:0;opacity:1;mask:none;background:var(--bright)}
+
+/* Project cards under the intro text */
+.stage{grid-column:1/-1;min-width:0;overflow:hidden;padding:.5rem 0}
+.deck{display:grid;justify-items:center}
+.book{--w:min(250px,64vw);grid-area:1/1;width:var(--w);min-height:250px;display:flex;flex-direction:column;justify-content:space-between;gap:1rem;text-align:left;padding:1.3rem 1.3rem 1.3rem 1.7rem;border:1px solid #55575d;border-radius:4px 12px 12px 4px;background:linear-gradient(90deg,#7b7e85 0 7px,#111 7px 9px,#0000 9px),linear-gradient(145deg,#222326,#08080a 60%,#2b2c30);transform:translateX(calc(var(--o) * (var(--w) + 1.5rem))) scale(.9);opacity:.55;transition:transform .7s ease,opacity .7s}
+.book.front{transform:none;opacity:1;border-color:var(--silver)}
+.book.away{opacity:0;visibility:hidden}
+.book strong{color:var(--bright);font-size:1.3rem;line-height:1.3}
+.book span{color:var(--steel);font-size:.75rem;line-height:1.5}
+.arrows{display:flex;justify-content:center;align-items:center;gap:1.2rem;margin-top:1rem;color:var(--steel)}

@@ -5,14 +5,30 @@ import { reducedMotion, scrollToSection } from '../../shared/motion';
 @Component({ selector: 'app-carousel', templateUrl: './carousel.html' })
 export class Carousel implements OnDestroy {
   readonly projects = PROJECTS;
-  readonly step = 360 / PROJECTS.length;
-  readonly turn = signal(0);
+  readonly active = signal(0);
+  paused = false;
   private readonly timer = reducedMotion()
     ? undefined
-    : setInterval(() => this.turn.update((n) => n + 1), 2800);
+    : setInterval(() => {
+        if (!this.paused) this.move(1);
+      }, 3500);
 
-  openProjects() {
-    scrollToSection('projects');
+  /** How many places card i sits to the left (negative) or right of the front card. */
+  offset(i: number) {
+    const count = this.projects.length;
+    const half = Math.floor(count / 2);
+    return ((i - this.active() + half + count) % count) - half;
+  }
+
+  move(by: number) {
+    const count = this.projects.length;
+    this.active.update((n) => (n + by + count) % count);
+  }
+
+  /** A side card comes to the front; the front card opens the Projects section. */
+  pick(i: number) {
+    if (i === this.active()) scrollToSection('projects');
+    else this.active.set(i);
   }
 
   ngOnDestroy() {
